@@ -50,6 +50,4 @@ too many terminal apps.
 > **hello**:  goodbye _— @kylebragger, May 20, 2026_
 
 <!-- GUESTBOOK:END -->
-✍️ **[Sign the guestbook](https://github.com/zackkitzmiller/zackkitzmiller/issues/new?labels=guestbook)**. Open an issue and a bot adds you here.
-
-<sub>☔ gee, I'm glad it's rainin'</sub>
+✍️ **[Sign the guestbook](https://github.com/zackkitzmiller/zackkitzmiller/issues/new?labels=guestbook)**. open a github issue on project labled 'guestbook' to sign the guestbook
