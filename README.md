@@ -1,57 +1,65 @@
-# 🌟✨🔥 ZACK'S TOTALLY AWESOME HOMEPAGE 🔥✨🌟
-<img src="https://scallywag.mudskipper-typhon.ts.net/pixel.gif"/>
+# Zack Kitzmiller
+
+Software engineer in Chicago. I run [z19r](https://z19r.com), drag race on weekends, and build
+too many terminal apps.
+
+<img src="https://scallywag.mudskipper-typhon.ts.net/pixel.gif" width="1" height="1" alt=""/>
+
+### Stuff I've made lately
+
+**In the terminal**
+
+- 🪠💾🚰 [smbark](https://smbark.z19r.com): a TUI for managing your SMB shares
+- 🥧🕳️ [tihole](https://github.com/z19r/tihole): a Pi-hole TUI. Also [for iOS](https://tihole.z19r.com/) 📱, for some reason
+- 🔌 [whose port is it anyway](https://whoseportisitanyway.z19r.com/): what the fuck is running on what port, and why
+- 🪡 [spindle](https://github.com/z19r/spindle): sorts out the mess in your Downloads folder
+- 🏗️ [stress riser](https://stress-riser.z19r.com): dead simple local HTTP load testing
+- 🥾⬆️ [initium](https://github.com/z19r/initium): tired of `touch .prettierrc; touch .editorconfig`? initium instead
+- 💦🪨 [whetstone](https://whetstone.z19r.com): makes Claude Code faster and cheaper
+
+**For grown-up apps**
+
+- 1️⃣⌛ [onetimer](https://github.com/z19r/onetimer): one-off Rails tasks that run once, like migrations
+- 🔥👀 [firewatch](https://github.com/z19r/firewatch): Prometheus brought the fire, Sentry keeps watch
+- 📖 [gha-guestbook](https://github.com/z19r/gha-guestbook): the GitHub Action that runs the guestbook at the bottom of this page
+
+**On my desk**
+
+- 🎧🎛️ [spotify now playing](https://zackkitzmiller.github.io/spotify-now-playing/): what's playing, on the Stream Deck+ touchscreen
+- 🎛️🔢 [value dial](https://zackkitzmiller.github.io/value-dial/): turn a Stream Deck+ dial to change the number in any text field, in any app
+- 🌆🕹️ [neongrid](https://github.com/z19r/neongrid-pihole): a synthwave cyberdeck theme for Pi-hole
+
+**Other**
+
+- 🍺 [drunkx](https://drunkx.com): we used to know how to party in 1999
+- 📦 [tree-weaver](https://github.com/zackkitzmiller/tree-weaver): make converting ASCII trees into nested file paths great again. In Erlang
+
+I also wrote [bragd](https://z19r.com), a long-running process that exists solely to talk me up.
+That's where this list comes from.
+
+### Skills
 
 ```
- ______   ___   ________ __    _________
-/___  /  /   | / ____/ //_/   /  _/ ___/
-   / /  / /| |/ /   / ,<      / / \__ \ 
-  / /  / ___ / /___/ /| |   _/ / ___/ / 
- / /__/_/__|_\____/_/_|_|__/__//____/  
-/__________________________________/
-                                           
-  ██╗  ██╗ ██████╗ ███╗   ███╗███████╗██████╗  █████╗  ██████╗ ███████╗
-  ██║  ██║██╔═══██╗████╗ ████║██╔════╝██╔══██╗██╔══██╗██╔════╝ ██╔════╝
-  ███████║██║   ██║██╔████╔██║█████╗  ██████╔╝███████║██║  ███╗█████╗  
-  ██╔══██║██║   ██║██║╚██╔╝██║██╔══╝  ██╔═══╝ ██╔══██║██║   ██║██╔══╝  
-  ██║  ██║╚██████╔╝██║ ╚═╝ ██║███████╗██║     ██║  ██║╚██████╔╝███████╗
-  ╚═╝  ╚═╝ ╚═════╝ ╚═╝     ╚═╝╚══════╝╚═╝     ╚═╝  ╚═╝ ╚═════╝ ╚══════╝
+put on      ████████████████████  100%
+my          █░░░░░░░░░░░░░░░░░░░    5%
+robe and    ██░░░░░░░░░░░░░░░░░░   10%
+wizard      ██████████████████░░   90%
+hat         ████████████████████████████████████████  2250%
+terraform   ████████████░░░░░░░░   60%  (suffering)
 ```
 
-<div align="center">
+Rust, Go, Ruby, Swift, Postgres, whatever else the job needs. Arch on a Framework 16, btw.
+I don't use vim. lol
 
-### ⚡💎 RAILS WIZARD 💎⚡ | 🏁💨 DRAG RACER 💨🏁 | 🐧⚙️ ARCH BTW ⚙️🐧
+### Racing
 
-```
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃  🎖️ SITE CERTIFIED: 100% AI SLOP FREE 🎖️  ┃  ⚡ POWERED BY VIM ⚡       ┃
-┃ i dont use vim. lol                                                   ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-```
-
-![](https://img.shields.io/badge/⚠️-UNDER_CONSTRUCTION-yellow?style=for-the-badge) ![](https://img.shields.io/badge/STATUS-ALWAYS_SHIPPING-brightgreen?style=for-the-badge) ![](https://img.shields.io/badge/WEBMASTER-ZACK-blue?style=for-the-badge)
-</div>
-
-```
-┌────────────────────────────────────────────────────────────────┐\
-│  🕐 LAST UPDATED: literally right now                          │ \
-│  📟 ESTABLISHED: 1998 (in internet years)                      │  \
-└────────────────────────────────────────────────────────────────┘   \
-\                                                                \    \
- \                                                                \    \
-  \________________________________________________________________\____\
-```
-
-### 👁️ VISITOR NUMBER <!--COUNTER:START-->82<!--COUNTER:END--> 👁️
+I'm one third of Evolution of Speed. We take a Toyota Supra to TX2K, FL2K, and Great Lakes
+Dragaway, and we hold a few world records. There's no replacement for displacement. 🏁
 
 ---
 
-### 🏆 SITE AWARDS 🏆
+👁️ You are visitor #<!--COUNTER:START-->82<!--COUNTER:END-->. A GitHub Action counted you. It's 1998 in here.
 
-![cool site](https://img.shields.io/badge/🌟-COOL_SITE_OF_THE_DAY-yellow) ![geocities approved](https://img.shields.io/badge/🏠-GEOCITIES_APPROVED-orange) ![netscape ready](https://img.shields.io/badge/🌐-NETSCAPE_READY-blue) ![best viewed](https://img.shields.io/badge/👀-BEST_VIEWED_WITH_EYES-purple)
-
-</div>
-
----
 <!-- GUESTBOOK:START -->
 ## 📖 GuestBook — 4 Entries
 <!-- GUESTBOOK:ENTRIES -->
@@ -64,357 +72,6 @@
 > **hello**:  goodbye _— @kylebragger, May 20, 2026_
 
 <!-- GUESTBOOK:END -->
-<div align="center">
+✍️ **[Sign the guestbook](https://github.com/zackkitzmiller/zackkitzmiller/issues/new?labels=guestbook)**. Open an issue and a bot adds you here.
 
-**[📝 SIGN MY GUESTBOOK 📝](https://github.com/zackkitzmiller/zackkitzmiller/issues/new?labels=guestbook)**
-
-</div>
-
----
-
-
-## 📢 WEBMASTER'S ANNOUNCEMENT 📢
-
-> **⚡ BREAKING NEWS ⚡** Currently launching Flourish or Forfeit - put money where your affirmations are! Beta testing NOW! 
-> 
-> **🏁 RACING UPDATE 🏁** Evolution of Speed set WORLD RECORDS with our Supra! Check stats below!
->
-> **💼 AVAILABLE FOR HIRE 💼** $250/hr for Rails optimization | Database wizardry | Performance tuning
-
----
-
-## 🎮 WHAT'S NEW 🎮
-
-<table>
-<tr><td width="50%" valign="top">
-
-### 🚀 ACTIVE MISSIONS 🚀
-
-**🔥 flourish or forfeit** `[BETA]`  
-DBT/ACT affirmations + real money stakes  
-*you skip a day? you lose your cash*  
-Status: Twilio A2P 10DLC compliance ✓  
-Launch: IMMINENT 🚨
-
-**🎨 markbin.net** `[REDESIGN]`  
-markdown → link (no BS)  
-Status: Typography overhaul in progress  
-Vibe: Distinctive, NOT generic  
-
-**🔗 knkylinks** `[CONCEPT]`  
-short URLs, weird names  
-Status: Brain mode 💭  
-
-**💼 shadow work`  
-Complex PostgreSQL query optimization  
-Status: Making things FAST ⚡  
-
-</td><td width="50%" valign="top">
-
-### 🏁 RACING STATS 🏁
-
-```
-╔══════════════════════════════╗
-║  TEAM: Evolution of Speed    ║
-║  CAR: Toyota Supra           ║
-║  STATUS: World Record Holder ║
-╚══════════════════════════════╝
-```
-
-**🏆 ACHIEVEMENTS:**
-- ✅ TX2K competitor
-- ✅ FL2K competitor  
-- ✅ Great Lakes Dragaway regular
-- ✅ Set multiple world records
-- ✅ Three-man underdog team
-- ✅ High-performance tuning
-
-**⚡ POWER LEVEL:** over 9000
-
-**🎯 STRATEGY:** Underdog status = competitive advantage
-
-</td></tr>
-</table>
-
----
-
-## 💻 TECH SHRINE 💻
-
-<div align="center">
-
-### ⚙️ THE STACK ⚙️
-
-```
-╔═══════════════════════════════════════════════════════════════════╗
-║                                                                   ║
-║   💎 RUBY ON RAILS → the one true path                            ║
-║   🐘 POSTGRESQL → with queries so complex they make devs cry      ║
-║   🐧 ARCH LINUX → btw (Framework 16" laptop)                      ║
-║   🌊 HYPRLAND → because tiling WMs are superior                   ║
-║   ☁️ AWS FARGATE → containers in the cloud                        ║
-║   🏗️ TERRAFORM → infrastructure as code                           ║
-║   📱 TWILIO → A2P 10DLC certified SMS                             ║
-║    ⚡ SIDEKIQ → background jobs that actually work                 ║
-║   🎨 TAILWIND → but tastefully, no gross stuff                    ║
-║                                                                   ║
-╚═══════════════════════════════════════════════════════════════════╝
-```
-
-### 📊 SKILL DISTRIBUTION 📊
-
-```bash
-Put on        ████████████████████ 100%
-my      ███████████████████░  5%
-robe and        ██████████████████░░  10%
-wizard      ██████████████████░░  90%
-hat          ████████████████░░░░  2250%
-Suffering Terraform   ████████████░░░░░░░░  60%
-```
-
-</div>
-
----
-
-## 📂 FREE SOFTWARE ARCHIVE 📂
-
-<div align="center">
-
-*💾 DOWNLOAD FREEWARE • SHAREWARE • OPEN SOURCE GREATNESS 💾*
-
-</div>
-
-| 📦 PACKAGE | 📝 DESCRIPTION | ⭐ RATING | 📥 STATUS |
-|------------|----------------|-----------|-----------|
-| **[tiny-php](https://github.com/zackkitzmiller/tiny-php)** | Reversible base62 ID obfuscation magic | ⭐⭐⭐⭐⭐ | STABLE |
-| **[holmes](https://github.com/zackkitzmiller/holmes)** | Mobile detection that doesn't suck | ⭐⭐⭐⭐☆ | MATURE |
-| **[nil](https://github.com/zackkitzmiller/nil)** | Null object pattern for PHP | ⭐⭐⭐⭐☆ | SOLID |
-| **[statsd-arduino](https://github.com/zackkitzmiller/statsd-arduino)** | StatsD client for Arduino boards | ⭐⭐⭐⭐☆ | WORKS |
-| **[zackstrap](https://github.com/zackkitzmiller/zackstrap)** | Bootstrap dotfiles (written in Rust) | ⭐⭐⭐⭐⭐ | BLAZING |
-| **[tree-weaver](https://github.com/zackkitzmiller/tree-weaver)** | ASCII tree → nested file paths (Erlang) | ⭐⭐⭐⭐☆ | FUNCTIONAL |
-
-```
-╔════════════════════════════════════════════════════════════════╗
-║  💝 ALL CODE IS GPL/MIT LICENSED BECAUSE SHARING IS CARING 💝  ║
-╚════════════════════════════════════════════════════════════════╝
-```
-
----
-
-## 💼 CONTRACTOR SERVICES 💼
-
-<table>
-<tr><td width="60%">
-
-### 📋 WHAT I DO FOR $$$ 📋
-
-```
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
- 💰 RATE: $250/hour (worth every penny)
- 🎯 FOCUS: Rails • Performance • Features
- 🤝 CLIENTS: Ticketing • Payments • SaaS
- 👥 NETWORK: Speedshop contractors
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-```
-
-**SPECIALTIES:**
-- 🐌→⚡ Optimize slow SQL (complex joins are my jam)
-- 🏗️ Build features that don't make users cry
-- 📊 CloudWatch + Sidekiq monitoring setup
-- 🤖 Terraform infrastructure automation  
-- 🎨 Frontend work (when unavoidable)
-- 🔍 Debug production crashes at 3am
-- 📈 Performance tuning (always)
-
-</td><td width="40%">
-
-### 🎨 DESIGN PHILOSOPHY 🎨
-
-```
-╔═══════════════════════════╗
-║   ❌ NO AI SLOP           ║
-║   ❌ NO FLASHY GARBAGE    ║
-║   ❌ NO GENERIC VIBES     ║
-║                           ║
-║   ✅ CLEAN MINIMAL        ║
-║   ✅ DISTINCTIVE TYPE     ║
-║   ✅ PRAGMATIC > DOGMA    ║
-╚═══════════════════════════╝
-```
-
-*if it looks like a chatbot made it, it's trash*
-
-</td></tr>
-</table>
-
----
-
-## 🔗 HOT LINKS 🔗
-
-<div align="center">
-
-### 🌟 COOL SITES I'M WORKING ON 🌟
-
-[🌸 flourish or forfeit 🌸](https://flourishorforfeit.com) • [📝 markbin.net 📝](https://markbin.net) • [🏢 z19r consultancy 🏢](https://github.com/z19r)
-
-### 💫 THE WEBRING 💫
-
-`[ ⬅️ PREVIOUS ]` | `[ 🎲 RANDOM ]` | `[ LIST ALL ]` | `[ ➡️ NEXT ]`
-
-*member of the Chicago Indie Dev webring since 1998*
-
-</div>
-
-
----
-
-## 🎵 NOW PLAYING 🎵
-
-<div align="center">
-
-```
-♪♫•*¨*•.¸¸   ♪♫•*¨*•.¸¸   ♪♫•*¨*•.¸¸
-
- 🎸 WHATEVER'S ON THE DYNO RUN PLAYLIST 🎸
-
-♪♫•*¨*•.¸¸   ♪♫•*¨*•.¸¸   ♪♫•*¨*•.¸¸
-```
-
-</div>
-
----
-
-## 📍 FIND THE WEBMASTER 📍
-
-<div align="center">
-
-### 🌆 CHICAGO, ILLINOIS, USA 🌆
-
-```
-┌──────────────────────────────────────┐
-│  📧 EMAIL: hit me up                 │
-│  🐦 TWITTER: probably complaining    │
-│  💼 LINKEDIN: looking professional   │
-│  🏢 COMPANY: z19r consultancy        │
-│  ⚙️  SYSTEM: Framework 16" + Arch    │
-│  🖥️  SETUP: Hyprland + Vim           │
-└──────────────────────────────────────┘
-```
-
-</div>
-
----
-
-<div align="center">
-
-## 🎖️ AFFILIATIONS & BADGES 🎖️
-
-![](https://img.shields.io/badge/💎-RUBY_GANG-red?style=flat-square) ![](https://img.shields.io/badge/🐧-ARCH_BTW-blue?style=flat-square) ![](https://img.shields.io/badge/🏁-EOS_RACING-black?style=flat-square) ![](https://img.shields.io/badge/🏢-Z19R-purple?style=flat-square) ![](https://img.shields.io/badge/⚡-CHICAGO-orange?style=flat-square) ![](https://img.shields.io/badge/💼-CONTRACTOR-green?style=flat-square)
-
-</div>
-
----
-
-## 📜 RANDOM WISDOM 📜
-
-<div align="center">
-
-> *"Shipping beats perfection"*
-> 
-> *"The best code is no code"*
-> 
-> *"If it ain't broke, you're not trying hard enough"*
->
-> *"There's no replacement for displacement"* 🏁
-
-</div>
-
----
-
-## ⚙️ TECHNICAL SPECIFICATIONS ⚙️
-
-<div align="center">
-
-```
-╔════════════════════════════════════════════════════════════════╗
-║                    SYSTEM REQUIREMENTS                         ║
-╠════════════════════════════════════════════════════════════════╣
-║  🖥️  BROWSER: Netscape Navigator 4.0 or higher                 ║
-║  📺 RESOLUTION: 800x600 (1024x768 recommended)                 ║
-║  🎨 COLORS: 256 colors minimum (millions preferred)            ║
-║  💾 STORAGE: 16MB RAM, 100MB HDD space                         ║
-║  📢 SOUND: SoundBlaster compatible                             ║
-║  🖱️  INPUT: Mouse with scroll wheel                            ║
-║  ⚡ CONNECTION: 56k modem minimum (T1 recommended)              ║
-╚════════════════════════════════════════════════════════════════╝
-```
-
-</div>
-
----
-
-## 🚧 SITE STATUS 🚧
-
-<div align="center">
-
-### ⚠️ PERPETUALLY UNDER CONSTRUCTION ⚠️
-
-![](https://img.shields.io/badge/🔨-ALWAYS_BUILDING-yellow?style=for-the-badge&logo=dev.to)
-
-*because shipping > perfection*
-
-```
-┌────────────────────────────────────┐
-│  🔧 LATEST UPDATES:                │
-│  • Racing stats section added      │
-│  • Guestbook enabled               │
-│  • Hot links updated               │
-│  • Visitor counter incremented     │
-│  • Webring joined                  │
-│  • More badges acquired            │
-└────────────────────────────────────┘
-```
-
-</div>
-
----
-
-<div align="center">
-
-```
-╔═══════════════════════════════════════════════════════════════════╗
-║                                                                   ║
-║              ⭐ THANK YOU FOR VISITING ZACK'S HOMEPAGE ⭐         ║
-║                                                                   ║
-║  📧 CONTACT WEBMASTER: for business, racing talk, or vim wars     ║
-║  📝 SIGN GUESTBOOK: leave your mark on internet history           ║
-║  🔄 BOOKMARK THIS PAGE: you know you want to                      ║
-║  📢 TELL YOUR FRIENDS: spread the word                            ║
-║                                                                   ║
-╚═══════════════════════════════════════════════════════════════════╝
-```
-
----
-
-### 🎪 SITE NAVIGATION 🎪
-
-`[ HOME ]` • `[ ABOUT ]` • `[ PROJECTS ]` • `[ RACING ]` • `[ CONTACT ]` • `[ GUESTBOOK ]` • `[ LINKS ]`
-
----
-
-<sub>💻 Built with Vim on Arch Linux (btw) 💻</sub>
-
-<sub>🚫 Made with 0% AI slop • 100% human chaos 🚫</sub>
-
-<sub>☔ gee i'm glad it's rainin' ☔</sub>
-
-<sub>🏠 Proudly hosted on GitHub Pages since 2026 🏠</sub>
-
-<sub>© 1998-2026 Zack Kitzmiller • All Rights Reserved • No spam plz</sub>
-
-<sub>⚡ Page generated in 0.003 seconds ⚡</sub>
-
----
-
-![](https://img.shields.io/badge/📟-GET_BACK_TO_TOP-blue?style=for-the-badge)
-
-</div>
+<sub>☔ gee, I'm glad it's rainin'</sub>
