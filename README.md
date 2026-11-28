@@ -10,17 +10,17 @@ too many terminal apps.
 **In the terminal**
 
 - 🪠💾🚰 [smbark](https://smbark.z19r.com): a TUI for managing your SMB shares
-- 🥧🕳️ [tihole](https://github.com/z19r/tihole): a Pi-hole TUI. Also [for iOS](https://tihole.z19r.com/) 📱, for some reason
-- 🔌 [whose port is it anyway](https://whoseportisitanyway.z19r.com/): what the fuck is running on what port, and why
-- 🪡 [spindle](https://github.com/z19r/spindle): sorts out the mess in your Downloads folder
+- 🥧🕳️ [tihole](https://github.com/z19r/tihole): a Pi-hole TUI. Also [for iOS](https://tihole.z19r.com/) 📱
+- 🔌 [whose port is it anyway](https://whoseportisitanyway.z19r.com/): what the fuck is running on what port and why
+- 🪡 [spindle](https://github.com/z19r/spindle): *alpha do not use*: ai powered file organizer
 - 🏗️ [stress riser](https://stress-riser.z19r.com): dead simple local HTTP load testing
-- 🥾⬆️ [initium](https://github.com/z19r/initium): tired of `touch .prettierrc; touch .editorconfig`? initium instead
-- 💦🪨 [whetstone](https://whetstone.z19r.com): makes Claude Code faster and cheaper
+- 🥾⬆️ [initium](https://github.com/z19r/initium): project level dot file bootstrapper
+- 💦🪨 [whetstone](https://whetstone.z19r.com): token saving and compression wrapper layered on top of headroom-ai
 
 **For grown-up apps**
 
-- 1️⃣⌛ [onetimer](https://github.com/z19r/onetimer): one-off Rails tasks that run once, like migrations
-- 🔥👀 [firewatch](https://github.com/z19r/firewatch): Prometheus brought the fire, Sentry keeps watch
+- 1️⃣⌛ [onetimer](https://github.com/z19r/onetimer): migration style one-off Rails tasks that run once
+- 🔥👀 [firewatch](https://github.com/z19r/firewatch): Prometheus to Sentry Application Metrics
 - 📖 [gha-guestbook](https://github.com/z19r/gha-guestbook): the GitHub Action that runs the guestbook at the bottom of this page
 
 **On my desk**
@@ -32,33 +32,11 @@ too many terminal apps.
 **Other**
 
 - 🍺 [drunkx](https://drunkx.com): we used to know how to party in 1999
-- 📦 [tree-weaver](https://github.com/zackkitzmiller/tree-weaver): make converting ASCII trees into nested file paths great again. In Erlang
-
-I also wrote [bragd](https://z19r.com), a long-running process that exists solely to talk me up.
-That's where this list comes from.
-
-### Skills
-
-```
-put on      ████████████████████  100%
-my          █░░░░░░░░░░░░░░░░░░░    5%
-robe and    ██░░░░░░░░░░░░░░░░░░   10%
-wizard      ██████████████████░░   90%
-hat         ████████████████████████████████████████  2250%
-terraform   ████████████░░░░░░░░   60%  (suffering)
-```
-
-Rust, Go, Ruby, Swift, Postgres, whatever else the job needs. Arch on a Framework 16, btw.
-I don't use vim. lol
-
-### Racing
-
-I'm one third of Evolution of Speed. We take a Toyota Supra to TX2K, FL2K, and Great Lakes
-Dragaway, and we hold a few world records. There's no replacement for displacement. 🏁
+- 📦 [tree-weaver](https://github.com/zackkitzmiller/tree-weaver): make converting ASCII trees into nested file paths great again. 
 
 ---
 
-👁️ You are visitor #<!--COUNTER:START-->82<!--COUNTER:END-->. A GitHub Action counted you. It's 1998 in here.
+👁️ You are visitor #<!--COUNTER:START-->82<!--COUNTER:END-->. 
 
 <!-- GUESTBOOK:START -->
 ## 📖 GuestBook — 4 Entries
